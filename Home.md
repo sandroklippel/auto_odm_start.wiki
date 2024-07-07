@@ -1,66 +1,64 @@
-## Processamento Automatizado de Imagens de Drone com NodeODM
+## Automated Drone Image Processing with NodeODM
 
-Este sistema automatiza o processamento de imagens de drone usando o NodeODM. Ele monitora um diretório, envia novas imagens para processamento no NodeODM e baixa os resultados automaticamente.
+This system automates the processing of drone imagery using NodeODM. It monitors a directory, submits new images for processing on NodeODM, and automatically downloads the results.
 
-**Autor:** Sandro Klippel
+**Author:** [Your Name]
+**Version:** 1.0
+**Contact:** [Your Email]
 
-**Versão:** 0.0.1
+### Installation
 
-**Contato:** sandroklippel@gmail.com
-
-### Instalação
-
-1. **Requisitos:**
+1. **Requirements:**
    * Python 3.x
-   * NodeODM instalado e configurado
-   * Biblioteca `pynodeodm` (instale com `pip install pynodeodm`)
+   * NodeODM installed and configured
+   * `pynodeodm` library (install with `pip install pynodeodm`)
 
-2. **Configuração:**
-   * Crie um arquivo de configuração `config.yaml` com as informações de acesso ao NodeODM (host, porta, token).
-   * Defina o diretório a ser monitorado e o diretório de destino para os resultados.
+2. **Configuration:**
+   * Create a configuration file `config.yaml` with NodeODM access information (host, port, token).
+   * Define the directory to be monitored and the destination directory for results.
 
-### Tutorial de Uso
+### Usage Tutorial
 
-1. **Inicie o Monitoramento:**
-   * Execute o script `drone_processing.py`.
-   * O script iniciará um loop infinito, monitorando o diretório especificado.
+1. **Start Monitoring:**
+   * Run the script `drone_processing.py`.
+   * The script will start an infinite loop, monitoring the specified directory.
 
-2. **Adicione Imagens:**
-   * Coloque as imagens de drone no diretório monitorado.
-   * O script detectará automaticamente as novas imagens.
+2. **Add Images:**
+   * Place drone images in the monitored directory.
+   * The script will automatically detect new images.
 
-3. **Processamento no NodeODM:**
-   * O script enviará as imagens para o NodeODM para processamento.
-   * Você pode acompanhar o progresso das tarefas no painel do NodeODM.
+3. **NodeODM Processing:**
+   * The script will submit the images to NodeODM for processing.
+   * You can track task progress in the NodeODM dashboard.
 
-4. **Download dos Resultados:**
-   * Quando o processamento for concluído, o script baixará os resultados para o diretório de destino.
+4. **Download Results:**
+   * When processing is complete, the script will download the results to the destination directory.
 
-### Estrutura do Código
+### Code Structure
 
-* `config.yaml`: Arquivo de configuração.
-* `drone_processing.py`: Script principal.
-* `process_task.py`: Funções para interagir com o NodeODM.
-* `utils.py`: Funções utilitárias.
+* `config.yaml`: Configuration file.
+* `drone_processing.py`: Main script.
+* `process_task.py`: Functions for interacting with NodeODM.
+* `utils.py`: Utility functions.
 
-### Funções Principais
+### Main Functions
 
-* `is_valid_dir(output_dir)`: Verifica se o diretório de saída é válido.
-* `process_new_files(node, new_files)`: Processa novas imagens encontradas no diretório.
-* `download_assets(task, completed, destination, dn)`: Faz o download dos resultados.
+* `is_valid_dir(output_dir)`: Checks if the output directory is valid.
+* `process_new_files(node, new_files)`: Processes new images found in the directory.
+* `download_assets(task, completed, destination, dn)`: Downloads the results.
 
-### Exemplo de Uso
+### Example Usage
 
 ```bash
 python drone_processing.py
 ```
 
-### Observações
+### Notes
 
-* Certifique-se de que o NodeODM esteja funcionando corretamente antes de executar o script.
-* Verifique os logs para acompanhar o progresso e identificar possíveis erros.
-* Personalize o arquivo de configuração de acordo com suas necessidades.
+* Make sure NodeODM is running correctly before executing the script.
+* Check the logs to track progress and identify potential errors.
+* Customize the configuration file according to your needs.
 
-### Licença
+### License
 
-Este projeto é licenciado sob a licença MIT. Consulte o arquivo `LICENSE` para obter mais detalhes.
+This project is licensed under the MIT License. See the `LICENSE` file for details.
